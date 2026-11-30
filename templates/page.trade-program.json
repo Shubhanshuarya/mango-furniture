@@ -14,12 +14,11 @@
       "settings": {
         "layout": "split",
         "show_breadcrumb": true,
-        "eyebrow": "For the trade",
-        "heading": "Made-by-hand pieces for <em>your projects.</em>",
+        "eyebrow": "Custom pieces",
+        "heading": "No MOQ or MOVs for <em>your projects.</em>",
         "heading_size": "xl",
-        "text": "<p>Exclusive benefits for interior designers, architects and trade professionals, direct from the workshop that makes every piece.</p>",
-        "image": "shopify://shop_images/trade-abel-bench.webp",
-        "button_label": "Apply to the program",
+        "text": "<p>Whether a complete project or just one item, we work with you to bring your designs to life!</p>",
+        "button_label": "Start now",
         "button_link": "#apply",
         "button_label_2": "",
         "button_link_2": ""
@@ -27,20 +26,13 @@
     },
     "benefits": {
       "type": "mf-service-cards",
-      "settings": {
-        "eyebrow": "Program benefits",
-        "heading": "Built around how designers work",
-        "text": "",
-        "columns": "4",
-        "background": "surface"
-      },
       "blocks": {
         "card_1": {
           "type": "card",
           "settings": {
             "icon": "tag",
             "title": "Exclusive pricing",
-            "text": "A trade discount on all orders for qualified members.",
+            "text": "Project specific pricing without the wholesale or retail mark up.",
             "link_label": "",
             "link": ""
           }
@@ -49,8 +41,8 @@
           "type": "card",
           "settings": {
             "icon": "leaf",
-            "title": "Free swatches",
-            "text": "Fabric and finish swatches for client presentations.",
+            "title": "Full Customization",
+            "text": "Flexibility with dimensions, materials, finishes and designs to suit your projects.",
             "link_label": "",
             "link": ""
           }
@@ -59,8 +51,8 @@
           "type": "card",
           "settings": {
             "icon": "chat",
-            "title": "Priority support",
-            "text": "Dedicated support and priority access for trade members.",
+            "title": "Hassle Free Importing",
+            "text": "We manage the logistics, customs, duties and tariffs with containers regularly shipping from our factory in India to our California warehouse.",
             "link_label": "",
             "link": ""
           }
@@ -69,8 +61,8 @@
           "type": "card",
           "settings": {
             "icon": "ruler",
-            "title": "Custom & volume",
-            "text": "Custom sizes and finishes, and pricing for multi-unit and commercial projects.",
+            "title": "No Middlemen",
+            "text": "Being the manufacturer ourselves, all extra costs associated with any middlemen are cut.",
             "link_label": "",
             "link": ""
           }
@@ -81,63 +73,17 @@
         "card_2",
         "card_3",
         "card_4"
-      ]
-    },
-    "eligibility": {
-      "type": "mf-text-steps",
+      ],
       "settings": {
-        "eyebrow": "Who it's for",
-        "heading": "Eligibility",
-        "text": "<p>Interior designers, architects, stagers, hospitality and commercial property owners, and other trade professionals with proof of business registration.</p>",
-        "eyebrow_2": "How to apply",
-        "text_2": "",
-        "background": "default"
-      },
-      "blocks": {
-        "step_1": {
-          "type": "step",
-          "settings": {
-            "title": "Apply online",
-            "text": "Tell us about your business using the form below."
-          }
-        },
-        "step_2": {
-          "type": "step",
-          "settings": {
-            "title": "Verification",
-            "text": "We review your proof of business and get back to you by email."
-          }
-        },
-        "step_3": {
-          "type": "step",
-          "settings": {
-            "title": "Shop with trade pricing",
-            "text": "Once approved, order with your trade pricing."
-          }
-        }
-      },
-      "block_order": [
-        "step_1",
-        "step_2",
-        "step_3"
-      ]
+        "eyebrow": "Program benefits",
+        "heading": "Built around how designers work",
+        "text": "",
+        "columns": "4",
+        "background": "surface"
+      }
     },
     "form": {
       "type": "mf-contact-form",
-      "settings": {
-        "anchor": "apply",
-        "eyebrow": "Application",
-        "heading": "Apply to the Trade Program",
-        "text": "<p>Takes about two minutes. Fields marked * are required.</p>",
-        "note": "",
-        "image": "",
-        "form_name": "Trade program application",
-        "tag": "trade-application",
-        "button_label": "Submit application",
-        "success": "<b>Application received.</b> We'll review your details and email you.",
-        "small_print": "",
-        "background": "surface"
-      },
       "blocks": {
         "f_1": {
           "type": "field",
@@ -145,13 +91,13 @@
             "type": "text",
             "label": "First name",
             "name": "first_name",
-            "required": true,
-            "width": "half",
             "placeholder": "",
             "options": "",
-            "error": "Required.",
+            "required": true,
+            "width": "half",
             "is_body": false,
-            "min_length": 10
+            "min_length": 10,
+            "error": "Required."
           }
         },
         "f_2": {
@@ -160,13 +106,13 @@
             "type": "text",
             "label": "Last name",
             "name": "last_name",
-            "required": true,
-            "width": "half",
             "placeholder": "",
             "options": "",
-            "error": "Required.",
+            "required": true,
+            "width": "half",
             "is_body": false,
-            "min_length": 10
+            "min_length": 10,
+            "error": "Required."
           }
         },
         "f_3": {
@@ -175,13 +121,13 @@
             "type": "email",
             "label": "Business email",
             "name": "email",
-            "required": true,
-            "width": "half",
             "placeholder": "",
             "options": "",
-            "error": "Enter a valid email.",
+            "required": true,
+            "width": "half",
             "is_body": false,
-            "min_length": 10
+            "min_length": 10,
+            "error": "Enter a valid email."
           }
         },
         "f_4": {
@@ -190,13 +136,13 @@
             "type": "tel",
             "label": "Phone",
             "name": "phone",
-            "required": true,
-            "width": "half",
             "placeholder": "",
             "options": "",
-            "error": "Enter a valid phone number.",
+            "required": true,
+            "width": "half",
             "is_body": false,
-            "min_length": 10
+            "min_length": 10,
+            "error": "Enter a valid phone number."
           }
         },
         "f_5": {
@@ -205,13 +151,13 @@
             "type": "text",
             "label": "Company name",
             "name": "company",
-            "required": true,
-            "width": "half",
             "placeholder": "",
             "options": "",
-            "error": "Required.",
+            "required": true,
+            "width": "half",
             "is_body": false,
-            "min_length": 10
+            "min_length": 10,
+            "error": "Required."
           }
         },
         "f_6": {
@@ -220,13 +166,13 @@
             "type": "url",
             "label": "Website or portfolio",
             "name": "website",
-            "required": false,
-            "width": "half",
             "placeholder": "https://",
             "options": "",
-            "error": "Enter a full URL starting with https://",
+            "required": false,
+            "width": "half",
             "is_body": false,
-            "min_length": 10
+            "min_length": 10,
+            "error": "Enter a full URL starting with https://"
           }
         },
         "f_7": {
@@ -235,13 +181,13 @@
             "type": "select",
             "label": "Profession",
             "name": "profession",
-            "required": true,
-            "width": "half",
             "placeholder": "",
             "options": "Interior designer, Architect, Home stager, Hospitality / commercial, Retailer, Other",
-            "error": "Choose your profession.",
+            "required": true,
+            "width": "half",
             "is_body": false,
-            "min_length": 10
+            "min_length": 10,
+            "error": "Choose your profession."
           }
         },
         "f_8": {
@@ -250,13 +196,13 @@
             "type": "text",
             "label": "Resale certificate / EIN",
             "name": "tax_id",
-            "required": true,
-            "width": "half",
             "placeholder": "",
             "options": "",
-            "error": "Required for verification.",
+            "required": true,
+            "width": "half",
             "is_body": false,
-            "min_length": 10
+            "min_length": 10,
+            "error": "Required for verification."
           }
         },
         "f_9": {
@@ -265,13 +211,13 @@
             "type": "textarea",
             "label": "Tell us about your projects",
             "name": "body",
-            "required": false,
-            "width": "full",
             "placeholder": "Typical project types, volumes, timelines…",
             "options": "",
-            "error": "Please fill in this field.",
+            "required": false,
+            "width": "full",
             "is_body": true,
-            "min_length": 10
+            "min_length": 10,
+            "error": "Please fill in this field."
           }
         },
         "f_10": {
@@ -280,13 +226,13 @@
             "type": "checkbox",
             "label": "I confirm the information is accurate.",
             "name": "confirm",
-            "required": true,
-            "width": "full",
             "placeholder": "",
             "options": "",
-            "error": "Please confirm to continue.",
+            "required": true,
+            "width": "full",
             "is_body": false,
-            "min_length": 10
+            "min_length": 10,
+            "error": "Please confirm to continue."
           }
         }
       },
@@ -301,13 +247,25 @@
         "f_8",
         "f_9",
         "f_10"
-      ]
+      ],
+      "settings": {
+        "anchor": "apply",
+        "eyebrow": "Let's work together",
+        "heading": "Need a custom piece for your next project? <em>Let's work together!</em>",
+        "text": "",
+        "note": "",
+        "form_name": "Trade program application",
+        "tag": "trade-application",
+        "button_label": "Submit application",
+        "success": "<strong>Application received.</strong> We'll review your details and email you.",
+        "small_print": "",
+        "background": "surface"
+      }
     }
   },
   "order": [
     "hero",
     "benefits",
-    "eligibility",
     "form"
   ]
 }
